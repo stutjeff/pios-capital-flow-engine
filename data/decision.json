@@ -1,7 +1,7 @@
 {
   "mode": "452",
   "lamp": "🟢",
-  "risk_score": 10.9,
+  "risk_score": 12.4,
   "components": [
     {
       "name": "信用市場",
@@ -11,13 +11,13 @@
       "parts": [
         {
           "factor": "HY OAS",
-          "value": -5.319148936170204,
+          "value": -7.532467532467535,
           "risk_points": 0.0,
           "rule": "20D 擴大×1.5"
         },
         {
           "factor": "IG OAS",
-          "value": -1.0309278350515427,
+          "value": -4.950495049504955,
           "risk_points": 0.0,
           "rule": "20D 擴大×1.5"
         }
@@ -40,19 +40,19 @@
     {
       "name": "美元與利率",
       "max": 20,
-      "score": 2.8,
+      "score": 4.3,
       "regime": "正常",
       "parts": [
         {
           "factor": "美元20D",
-          "value": 0.0,
+          "value": -3.8895635658513394,
           "risk_points": 0,
           "rule": "正報酬×2"
         },
         {
           "factor": "10Y殖利率20D",
-          "value": 2.8397565922920975,
-          "risk_points": 2.8397565922920975,
+          "value": 4.320987654320985,
+          "risk_points": 4.320987654320985,
           "rule": "正變化×1"
         }
       ]
@@ -113,18 +113,18 @@
     "514": {
       "risk_target": 30.0,
       "confidence_target": 65.0,
-      "risk_points_needed": 19.1,
+      "risk_points_needed": 17.6,
       "confidence_points_needed": 0,
-      "risk_progress_pct": 36.3,
+      "risk_progress_pct": 41.3,
       "confidence_progress_pct": 100,
       "eligible": false
     },
     "433": {
       "risk_target": 55.0,
       "confidence_target": 70.0,
-      "risk_points_needed": 44.1,
+      "risk_points_needed": 42.6,
       "confidence_points_needed": 0,
-      "risk_progress_pct": 19.8,
+      "risk_progress_pct": 22.5,
       "confidence_progress_pct": 100,
       "eligible": false
     }
@@ -133,7 +133,7 @@
   "market_state": "ROTATION",
   "market_state_zh": "板塊輪動",
   "version": "6.6.2",
-  "generated_at_taipei": "2027-01-02 01:31:12+0800",
+  "generated_at_taipei": "2027-01-03 00:21:14+0800",
   "state_engine": {
     "state": "ROTATION",
     "state_zh": "板塊輪動",
@@ -141,36 +141,36 @@
     "candidate_state_zh": "正常",
     "previous_state": "ROTATION",
     "transition_note": "降級需連續改善 3 天，目前僅 0 天",
-    "risk_score": 10.6,
-    "risk_percentile_180d": 10.6,
-    "risk_rank_180d": 162,
+    "risk_score": 12.1,
+    "risk_percentile_180d": 13.9,
+    "risk_rank_180d": 156,
     "history_count": 180,
-    "accumulation_score": 9.4,
+    "accumulation_score": 10.3,
     "momentum": {
-      "1d": 0.0,
-      "3d": 0.1,
-      "5d": 4.6,
-      "slope_5d": 0.35,
-      "slope_10d": -0.37,
-      "label": "加速惡化"
+      "1d": 1.5,
+      "3d": 0.5,
+      "5d": 3.1,
+      "slope_5d": 0.22,
+      "slope_10d": -0.43,
+      "label": "震盪"
     },
     "velocity": {
-      "daily_velocity_3d": 1.9,
-      "daily_velocity_5d": 0.35,
-      "daily_velocity_10d": -0.37,
-      "acceleration": 2.27,
+      "daily_velocity_3d": 0.75,
+      "daily_velocity_5d": 0.22,
+      "daily_velocity_10d": -0.43,
+      "acceleration": 1.18,
       "positive_days_5": 3,
-      "non_decline_days_7": 4,
-      "range_7d": 4.6,
-      "off_30d_peak": -47.0,
-      "label": "緩慢累積"
+      "non_decline_days_7": 5,
+      "range_7d": 6.1,
+      "off_30d_peak": -35.7,
+      "label": "橫向震盪"
     },
     "persistence": {
       "above_observe": 0,
       "above_alert": 0,
       "above_risk_off": 0,
       "non_decreasing": 2,
-      "strictly_rising": 0,
+      "strictly_rising": 1,
       "improving": 0
     },
     "breadth": {
@@ -200,9 +200,9 @@
         {
           "column": "dollar_rates_score",
           "label": "美元與利率",
-          "score": 2.8,
+          "score": 4.3,
           "max": 20.0,
-          "ratio_pct": 14.0,
+          "ratio_pct": 21.5,
           "active": false
         },
         {
@@ -228,7 +228,7 @@
       "confirmed": [
         "波動率 7.8/15 已升溫",
         "跨市場傳導已達 2/4（跨區域產業傳導）",
-        "2 條價格輪動路徑達初步確認以上"
+        "4 條價格輪動路徑達初步確認以上"
       ],
       "blockers": [
         "總風險尚低於風險撤退門檻 35",
@@ -239,16 +239,16 @@
       ]
     },
     "recent_scores": [
-      6.7,
       18.2,
       18.3,
-      6.5,
+      6.6,
       6.0,
-      8.9,
+      9.0,
       10.5,
-      6.8,
+      11.6,
       10.6,
-      10.6
+      10.6,
+      12.1
     ],
     "contagion": {
       "stage": 2,
@@ -268,21 +268,21 @@
       "paths": [
         {
           "from": "黃金",
-          "to": "科技",
+          "to": "能源",
           "from_change_20d": -6.006067323960085,
-          "to_change_20d": 6.349337906675756,
-          "spread_20d": 12.4,
-          "strength_percentile": 58.9,
+          "to_change_20d": 5.375371386391503,
+          "spread_20d": 11.4,
+          "strength_percentile": 57.7,
           "stars": 2,
-          "level": "推測",
-          "evidence_score": 4,
+          "level": "初步確認",
+          "evidence_score": 5,
           "max_evidence_score": 8,
           "checks": [
             "1D✓",
             "5D✓",
             "20D✓",
             "1D×",
-            "5D×",
+            "5D✓",
             "20D✓"
           ],
           "freshness_ok": false,
@@ -292,12 +292,36 @@
         },
         {
           "from": "小型股",
-          "to": "中國",
+          "to": "科技",
           "from_change_20d": -4.45450603762334,
-          "to_change_20d": 3.175644642739983,
-          "spread_20d": 7.6,
-          "strength_percentile": 85.2,
+          "to_change_20d": 3.221582660803768,
+          "spread_20d": 7.7,
+          "strength_percentile": 85.0,
           "stars": 4,
+          "level": "初步確認",
+          "evidence_score": 6,
+          "max_evidence_score": 8,
+          "checks": [
+            "1D✓",
+            "5D✓",
+            "20D✓",
+            "1D×",
+            "5D✓",
+            "20D✓"
+          ],
+          "freshness_ok": false,
+          "flow_type": "PRICE_ROTATION_PROXY",
+          "true_flow_confirmed": false,
+          "disclaimer": "相對價格輪動代理，不等同ETF申購贖回或實際資金轉帳。"
+        },
+        {
+          "from": "必需消費",
+          "to": "中國",
+          "from_change_20d": -3.925845147219198,
+          "to_change_20d": 3.175644642739983,
+          "spread_20d": 7.1,
+          "strength_percentile": 72.4,
+          "stars": 3,
           "level": "初步確認",
           "evidence_score": 6,
           "max_evidence_score": 8,
@@ -315,13 +339,13 @@
           "disclaimer": "相對價格輪動代理，不等同ETF申購贖回或實際資金轉帳。"
         },
         {
-          "from": "必需消費",
-          "to": "美股大盤",
-          "from_change_20d": -3.925845147219198,
-          "to_change_20d": 0.5367951910558943,
-          "spread_20d": 4.5,
-          "strength_percentile": 73.8,
-          "stars": 3,
+          "from": "新興市場",
+          "to": "台灣半導體",
+          "from_change_20d": -3.3287029891444164,
+          "to_change_20d": 2.5906735751295207,
+          "spread_20d": 5.9,
+          "strength_percentile": 51.2,
+          "stars": 2,
           "level": "初步確認",
           "evidence_score": 5,
           "max_evidence_score": 8,
@@ -330,7 +354,7 @@
             "5D✓",
             "20D✓",
             "1D×",
-            "5D×",
+            "5D✓",
             "20D✓"
           ],
           "freshness_ok": false,
@@ -339,12 +363,12 @@
           "disclaimer": "相對價格輪動代理，不等同ETF申購贖回或實際資金轉帳。"
         },
         {
-          "from": "新興市場",
-          "to": "半導體",
-          "from_change_20d": -3.3287029891444164,
-          "to_change_20d": 0.3134157365852097,
-          "spread_20d": 3.6,
-          "strength_percentile": 51.6,
+          "from": "公用事業",
+          "to": "美股大盤",
+          "from_change_20d": -2.379887532549496,
+          "to_change_20d": 0.5367951910558943,
+          "spread_20d": 2.9,
+          "strength_percentile": 36.0,
           "stars": 2,
           "level": "推測",
           "evidence_score": 4,
@@ -355,30 +379,6 @@
             "20D✓",
             "1D×",
             "5D×",
-            "20D✓"
-          ],
-          "freshness_ok": false,
-          "flow_type": "PRICE_ROTATION_PROXY",
-          "true_flow_confirmed": false,
-          "disclaimer": "相對價格輪動代理，不等同ETF申購贖回或實際資金轉帳。"
-        },
-        {
-          "from": "金融",
-          "to": "能源",
-          "from_change_20d": -2.886634009797062,
-          "to_change_20d": 0.28323172195285906,
-          "spread_20d": 3.2,
-          "strength_percentile": 53.5,
-          "stars": 2,
-          "level": "推測",
-          "evidence_score": 4,
-          "max_evidence_score": 8,
-          "checks": [
-            "1D✓",
-            "5D×",
-            "20D✓",
-            "1D×",
-            "5D✓",
             "20D✓"
           ],
           "freshness_ok": false,
@@ -388,11 +388,11 @@
         }
       ],
       "counts": {
-        "推測": 3,
-        "初步確認": 2,
+        "推測": 1,
+        "初步確認": 4,
         "高度確認": 0
       },
-      "confirmed_paths": 2,
+      "confirmed_paths": 4,
       "all_price_proxy": true
     }
   },
@@ -402,69 +402,70 @@
     "reason_zh": "",
     "matches": [
       {
-        "id": "covid_2020",
-        "label": "2020 疫情流動性危機",
-        "similarity_pct": 90.0,
-        "trajectory_pct": 85.2,
-        "component_pct": 98.8,
-        "coverage_pct": 100.0,
-        "comparison_mode": "TRAJECTORY_AND_COMPONENTS",
-        "reference_start": "2020-01-15",
-        "reference_end": "2020-04-30",
-        "phase_day": 68,
-        "phase_date": "2020-04-15",
-        "next_stage": {
-          "available": true,
-          "horizon_days": 10,
-          "direction": "高檔震盪",
-          "risk_change": -2.8,
-          "max_worsening": 1.6,
-          "leading_components": []
-        }
-      },
-      {
         "id": "china_2015",
         "label": "2015 中國與全球製造衝擊",
-        "similarity_pct": 89.7,
-        "trajectory_pct": 85.7,
-        "component_pct": 97.1,
+        "similarity_pct": 88.6,
+        "trajectory_pct": 82.7,
+        "component_pct": 99.7,
         "coverage_pct": 100.0,
         "comparison_mode": "TRAJECTORY_AND_COMPONENTS",
         "reference_start": "2015-06-01",
         "reference_end": "2016-02-29",
-        "phase_day": 119,
-        "phase_date": "2015-10-21",
+        "phase_day": 120,
+        "phase_date": "2015-10-22",
         "next_stage": {
           "available": true,
           "horizon_days": 10,
-          "direction": "逐步惡化",
-          "risk_change": 3.3,
-          "max_worsening": 5.1,
+          "direction": "高檔震盪",
+          "risk_change": 2.7,
+          "max_worsening": 4.5,
           "leading_components": [
-            "美元與利率+4.0"
+            "美元與利率+1.5",
+            "波動率+1.2"
           ]
+        }
+      },
+      {
+        "id": "covid_2020",
+        "label": "2020 疫情流動性危機",
+        "similarity_pct": 88.5,
+        "trajectory_pct": 83.6,
+        "component_pct": 97.7,
+        "coverage_pct": 100.0,
+        "comparison_mode": "TRAJECTORY_AND_COMPONENTS",
+        "reference_start": "2020-01-15",
+        "reference_end": "2020-04-30",
+        "phase_day": 69,
+        "phase_date": "2020-04-16",
+        "next_stage": {
+          "available": true,
+          "horizon_days": 10,
+          "direction": "逐步改善",
+          "risk_change": -3.2,
+          "max_worsening": 1.1,
+          "leading_components": []
         }
       },
       {
         "id": "inflation_2022",
         "label": "2022 通膨升息熊市",
-        "similarity_pct": 89.6,
-        "trajectory_pct": 84.1,
-        "component_pct": 100.0,
+        "similarity_pct": 88.2,
+        "trajectory_pct": 82.2,
+        "component_pct": 99.4,
         "coverage_pct": 100.0,
         "comparison_mode": "TRAJECTORY_AND_COMPONENTS",
         "reference_start": "2022-01-01",
         "reference_end": "2022-10-31",
-        "phase_day": 166,
-        "phase_date": "2022-07-09",
+        "phase_day": 167,
+        "phase_date": "2022-07-10",
         "next_stage": {
           "available": true,
           "horizon_days": 10,
           "direction": "高檔震盪",
-          "risk_change": 0.4,
-          "max_worsening": 7.9,
+          "risk_change": 1.7,
+          "max_worsening": 7.8,
           "leading_components": [
-            "美元與利率+0.5"
+            "美元與利率+2.7"
           ]
         }
       }
@@ -507,21 +508,21 @@
     "paths": [
       {
         "from": "黃金",
-        "to": "科技",
+        "to": "能源",
         "from_change_20d": -6.006067323960085,
-        "to_change_20d": 6.349337906675756,
-        "spread_20d": 12.4,
-        "strength_percentile": 58.9,
+        "to_change_20d": 5.375371386391503,
+        "spread_20d": 11.4,
+        "strength_percentile": 57.7,
         "stars": 2,
-        "level": "推測",
-        "evidence_score": 4,
+        "level": "初步確認",
+        "evidence_score": 5,
         "max_evidence_score": 8,
         "checks": [
           "1D✓",
           "5D✓",
           "20D✓",
           "1D×",
-          "5D×",
+          "5D✓",
           "20D✓"
         ],
         "freshness_ok": false,
@@ -531,12 +532,36 @@
       },
       {
         "from": "小型股",
-        "to": "中國",
+        "to": "科技",
         "from_change_20d": -4.45450603762334,
-        "to_change_20d": 3.175644642739983,
-        "spread_20d": 7.6,
-        "strength_percentile": 85.2,
+        "to_change_20d": 3.221582660803768,
+        "spread_20d": 7.7,
+        "strength_percentile": 85.0,
         "stars": 4,
+        "level": "初步確認",
+        "evidence_score": 6,
+        "max_evidence_score": 8,
+        "checks": [
+          "1D✓",
+          "5D✓",
+          "20D✓",
+          "1D×",
+          "5D✓",
+          "20D✓"
+        ],
+        "freshness_ok": false,
+        "flow_type": "PRICE_ROTATION_PROXY",
+        "true_flow_confirmed": false,
+        "disclaimer": "相對價格輪動代理，不等同ETF申購贖回或實際資金轉帳。"
+      },
+      {
+        "from": "必需消費",
+        "to": "中國",
+        "from_change_20d": -3.925845147219198,
+        "to_change_20d": 3.175644642739983,
+        "spread_20d": 7.1,
+        "strength_percentile": 72.4,
+        "stars": 3,
         "level": "初步確認",
         "evidence_score": 6,
         "max_evidence_score": 8,
@@ -554,13 +579,13 @@
         "disclaimer": "相對價格輪動代理，不等同ETF申購贖回或實際資金轉帳。"
       },
       {
-        "from": "必需消費",
-        "to": "美股大盤",
-        "from_change_20d": -3.925845147219198,
-        "to_change_20d": 0.5367951910558943,
-        "spread_20d": 4.5,
-        "strength_percentile": 73.8,
-        "stars": 3,
+        "from": "新興市場",
+        "to": "台灣半導體",
+        "from_change_20d": -3.3287029891444164,
+        "to_change_20d": 2.5906735751295207,
+        "spread_20d": 5.9,
+        "strength_percentile": 51.2,
+        "stars": 2,
         "level": "初步確認",
         "evidence_score": 5,
         "max_evidence_score": 8,
@@ -569,7 +594,7 @@
           "5D✓",
           "20D✓",
           "1D×",
-          "5D×",
+          "5D✓",
           "20D✓"
         ],
         "freshness_ok": false,
@@ -578,12 +603,12 @@
         "disclaimer": "相對價格輪動代理，不等同ETF申購贖回或實際資金轉帳。"
       },
       {
-        "from": "新興市場",
-        "to": "半導體",
-        "from_change_20d": -3.3287029891444164,
-        "to_change_20d": 0.3134157365852097,
-        "spread_20d": 3.6,
-        "strength_percentile": 51.6,
+        "from": "公用事業",
+        "to": "美股大盤",
+        "from_change_20d": -2.379887532549496,
+        "to_change_20d": 0.5367951910558943,
+        "spread_20d": 2.9,
+        "strength_percentile": 36.0,
         "stars": 2,
         "level": "推測",
         "evidence_score": 4,
@@ -594,30 +619,6 @@
           "20D✓",
           "1D×",
           "5D×",
-          "20D✓"
-        ],
-        "freshness_ok": false,
-        "flow_type": "PRICE_ROTATION_PROXY",
-        "true_flow_confirmed": false,
-        "disclaimer": "相對價格輪動代理，不等同ETF申購贖回或實際資金轉帳。"
-      },
-      {
-        "from": "金融",
-        "to": "能源",
-        "from_change_20d": -2.886634009797062,
-        "to_change_20d": 0.28323172195285906,
-        "spread_20d": 3.2,
-        "strength_percentile": 53.5,
-        "stars": 2,
-        "level": "推測",
-        "evidence_score": 4,
-        "max_evidence_score": 8,
-        "checks": [
-          "1D✓",
-          "5D×",
-          "20D✓",
-          "1D×",
-          "5D✓",
           "20D✓"
         ],
         "freshness_ok": false,
@@ -627,11 +628,11 @@
       }
     ],
     "counts": {
-      "推測": 3,
-      "初步確認": 2,
+      "推測": 1,
+      "初步確認": 4,
       "高度確認": 0
     },
-    "confirmed_paths": 2,
+    "confirmed_paths": 4,
     "all_price_proxy": true
   },
   "time_layers": {
@@ -642,8 +643,8 @@
           "label": "美國半導體",
           "change_pct": -1.54,
           "latest_date": "2026-12-31",
-          "freshness": "STALE",
-          "lag_hours": 49.5,
+          "freshness": "VERY_STALE",
+          "lag_hours": 72.3,
           "market_session": "US_CLOSE"
         },
         {
@@ -651,17 +652,8 @@
           "label": "必需消費",
           "change_pct": -1.28,
           "latest_date": "2026-12-31",
-          "freshness": "STALE",
-          "lag_hours": 49.5,
-          "market_session": "US_CLOSE"
-        },
-        {
-          "factor": "XLF_FINANCIALS",
-          "label": "金融",
-          "change_pct": -1.05,
-          "latest_date": "2026-12-31",
-          "freshness": "STALE",
-          "lag_hours": 49.5,
+          "freshness": "VERY_STALE",
+          "lag_hours": 72.3,
           "market_session": "US_CLOSE"
         },
         {
@@ -669,8 +661,17 @@
           "label": "美股大盤",
           "change_pct": -0.9,
           "latest_date": "2026-12-31",
-          "freshness": "STALE",
-          "lag_hours": 49.5,
+          "freshness": "VERY_STALE",
+          "lag_hours": 72.3,
+          "market_session": "US_CLOSE"
+        },
+        {
+          "factor": "XLF_FINANCIALS",
+          "label": "金融",
+          "change_pct": -0.84,
+          "latest_date": "2026-12-31",
+          "freshness": "VERY_STALE",
+          "lag_hours": 72.3,
           "market_session": "US_CLOSE"
         },
         {
@@ -678,17 +679,17 @@
           "label": "Nasdaq 100",
           "change_pct": -0.75,
           "latest_date": "2026-12-31",
-          "freshness": "STALE",
-          "lag_hours": 49.5,
+          "freshness": "VERY_STALE",
+          "lag_hours": 72.3,
           "market_session": "US_CLOSE"
         },
         {
           "factor": "XLE_ENERGY",
           "label": "能源",
           "change_pct": -0.7,
-          "latest_date": "2026-12-31",
-          "freshness": "STALE",
-          "lag_hours": 49.5,
+          "latest_date": "",
+          "freshness": "UNKNOWN",
+          "lag_hours": null,
           "market_session": "US_CLOSE"
         }
       ],
@@ -706,9 +707,9 @@
           "factor": "TW_SEMICONDUCTOR",
           "label": "台灣半導體",
           "change_pct": -0.11,
-          "latest_date": "",
-          "freshness": "UNKNOWN",
-          "lag_hours": null,
+          "latest_date": "2026-12-31",
+          "freshness": "VERY_STALE",
+          "lag_hours": 72.3,
           "market_session": "ASIA_CLOSE"
         },
         {
@@ -725,13 +726,13 @@
     "session_info": {
       "US_CLOSE": {
         "latest_market_date": "2026-12-31",
-        "run_date": "2027-01-02",
+        "run_date": "2027-01-03",
         "no_new_session": true,
         "session_note": "非交易日或尚無新收盤，沿用最近有效交易日"
       },
       "ASIA_CLOSE": {
-        "latest_market_date": "",
-        "run_date": "2027-01-02",
+        "latest_market_date": "2026-12-31",
+        "run_date": "2027-01-03",
         "no_new_session": true,
         "session_note": "非交易日或尚無新收盤，沿用最近有效交易日"
       }
@@ -751,8 +752,8 @@
         "label": "美國半導體",
         "change_pct": -3.71,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
@@ -760,8 +761,8 @@
         "label": "Nasdaq 100",
         "change_pct": -1.13,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
@@ -769,8 +770,8 @@
         "label": "美股大盤",
         "change_pct": -0.66,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
@@ -778,35 +779,35 @@
         "label": "必需消費",
         "change_pct": -0.31,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
         "factor": "XLF_FINANCIALS",
         "label": "金融",
-        "change_pct": 1.49,
+        "change_pct": 0.47,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
         "factor": "XLE_ENERGY",
         "label": "能源",
-        "change_pct": 1.84,
-        "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "change_pct": 3.5,
+        "latest_date": "",
+        "freshness": "UNKNOWN",
+        "lag_hours": null,
         "market_session": "US_CLOSE"
       },
       {
         "factor": "TW_SEMICONDUCTOR",
         "label": "台灣半導體",
         "change_pct": 4.72,
-        "latest_date": "",
-        "freshness": "UNKNOWN",
-        "lag_hours": null,
+        "latest_date": "2026-12-31",
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "ASIA_CLOSE"
       }
     ],
@@ -816,8 +817,8 @@
         "label": "黃金",
         "change_pct": -6.01,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
@@ -825,8 +826,8 @@
         "label": "美國小型股",
         "change_pct": -4.45,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
@@ -834,8 +835,8 @@
         "label": "必需消費",
         "change_pct": -3.93,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
@@ -843,17 +844,8 @@
         "label": "新興市場",
         "change_pct": -3.33,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
-        "market_session": "US_CLOSE"
-      },
-      {
-        "factor": "XLF_FINANCIALS",
-        "label": "金融",
-        "change_pct": -2.89,
-        "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
@@ -861,24 +853,24 @@
         "label": "公用事業",
         "change_pct": -2.38,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
-        "factor": "TW_SEMICONDUCTOR",
-        "label": "台灣半導體",
-        "change_pct": -1.53,
-        "latest_date": "",
-        "freshness": "UNKNOWN",
-        "lag_hours": null,
-        "market_session": "ASIA_CLOSE"
+        "factor": "XLF_FINANCIALS",
+        "label": "金融",
+        "change_pct": -1.54,
+        "latest_date": "2026-12-31",
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
+        "market_session": "US_CLOSE"
       },
       {
         "factor": "TLT",
         "label": "長天期美債",
         "change_pct": -1.27,
-        "latest_date": "2027-01-02",
+        "latest_date": "2027-01-03",
         "freshness": "UNKNOWN",
         "lag_hours": null,
         "market_session": "US_CLOSE"
@@ -888,8 +880,8 @@
         "label": "投資級債ETF",
         "change_pct": -0.11,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
@@ -897,17 +889,8 @@
         "label": "高收益債ETF",
         "change_pct": 0.2,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
-        "market_session": "US_CLOSE"
-      },
-      {
-        "factor": "XLE_ENERGY",
-        "label": "能源",
-        "change_pct": 0.28,
-        "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
@@ -915,8 +898,8 @@
         "label": "美國半導體",
         "change_pct": 0.31,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
@@ -924,26 +907,44 @@
         "label": "美股大盤",
         "change_pct": 0.54,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
+      },
+      {
+        "factor": "TW_SEMICONDUCTOR",
+        "label": "台灣半導體",
+        "change_pct": 2.59,
+        "latest_date": "2026-12-31",
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
+        "market_session": "ASIA_CLOSE"
       },
       {
         "factor": "FXI",
         "label": "中國大型股ADR代理",
         "change_pct": 3.18,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
         "factor": "XLK_TECH",
         "label": "科技",
-        "change_pct": 6.35,
+        "change_pct": 3.22,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
+        "market_session": "US_CLOSE"
+      },
+      {
+        "factor": "XLE_ENERGY",
+        "label": "能源",
+        "change_pct": 5.38,
+        "latest_date": "",
+        "freshness": "UNKNOWN",
+        "lag_hours": null,
         "market_session": "US_CLOSE"
       }
     ],
@@ -953,35 +954,35 @@
         "label": "美國半導體",
         "change_pct": -72.07,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
         "factor": "TW_SEMICONDUCTOR",
         "label": "台灣半導體",
-        "change_pct": -19.84,
-        "latest_date": "",
-        "freshness": "UNKNOWN",
-        "lag_hours": null,
+        "change_pct": -23.03,
+        "latest_date": "2026-12-31",
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "ASIA_CLOSE"
+      },
+      {
+        "factor": "XLK_TECH",
+        "label": "科技",
+        "change_pct": -17.29,
+        "latest_date": "2026-12-31",
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
+        "market_session": "US_CLOSE"
       },
       {
         "factor": "GLD",
         "label": "黃金",
         "change_pct": -15.57,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
-        "market_session": "US_CLOSE"
-      },
-      {
-        "factor": "XLK_TECH",
-        "label": "科技",
-        "change_pct": -11.12,
-        "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
@@ -989,8 +990,8 @@
         "label": "新興市場",
         "change_pct": -10.31,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
@@ -998,8 +999,8 @@
         "label": "中國大型股ADR代理",
         "change_pct": -5.3,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
@@ -1007,8 +1008,8 @@
         "label": "美股大盤",
         "change_pct": -4.41,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
@@ -1016,26 +1017,17 @@
         "label": "美國小型股",
         "change_pct": -2.95,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
         "factor": "TLT",
         "label": "長天期美債",
         "change_pct": -1.1,
-        "latest_date": "2027-01-02",
+        "latest_date": "2027-01-03",
         "freshness": "UNKNOWN",
         "lag_hours": null,
-        "market_session": "US_CLOSE"
-      },
-      {
-        "factor": "XLE_ENERGY",
-        "label": "能源",
-        "change_pct": -1.09,
-        "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
         "market_session": "US_CLOSE"
       },
       {
@@ -1043,8 +1035,8 @@
         "label": "投資級債ETF",
         "change_pct": 0.12,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
@@ -1052,26 +1044,17 @@
         "label": "高收益債ETF",
         "change_pct": 0.22,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       },
       {
-        "factor": "XLP_STAPLES",
-        "label": "必需消費",
-        "change_pct": 0.55,
-        "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
-        "market_session": "US_CLOSE"
-      },
-      {
-        "factor": "XLF_FINANCIALS",
-        "label": "金融",
-        "change_pct": 1.62,
-        "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "factor": "XLE_ENERGY",
+        "label": "能源",
+        "change_pct": 0.56,
+        "latest_date": "",
+        "freshness": "UNKNOWN",
+        "lag_hours": null,
         "market_session": "US_CLOSE"
       },
       {
@@ -1079,8 +1062,26 @@
         "label": "公用事業",
         "change_pct": 1.87,
         "latest_date": "2026-12-31",
-        "freshness": "STALE",
-        "lag_hours": 49.5,
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
+        "market_session": "US_CLOSE"
+      },
+      {
+        "factor": "XLP_STAPLES",
+        "label": "必需消費",
+        "change_pct": 2.04,
+        "latest_date": "2026-12-31",
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
+        "market_session": "US_CLOSE"
+      },
+      {
+        "factor": "XLF_FINANCIALS",
+        "label": "金融",
+        "change_pct": 2.21,
+        "latest_date": "2026-12-31",
+        "freshness": "VERY_STALE",
+        "lag_hours": 72.3,
         "market_session": "US_CLOSE"
       }
     ],
